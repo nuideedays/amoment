@@ -116,4 +116,4 @@ Third-party assets, external references, and content may have separate licensing
 
 Created and maintained by the A Moment project maintainer.
 
-**A Moment — Pause. Breathe. Be Here.**
+**A Moment — Pause. Breathe. Be Here.** 
