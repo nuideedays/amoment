@@ -254,3 +254,4 @@ The MVP should not be considered complete until:
 - Core application assets are available offline where supported.
 - Automated tests pass.
 - Safety and privacy documentation matches actual implementation.
+ 
